@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/branding/logo.png" alt="MediLink-IoT logo" width="230">
+</p>
+
 # MediLink-IoT
 
 家庭用药管理项目：Android 客户端、Java Servlet 后端、MySQL、OneNET 和 STM32/FreeRTOS 固件。支持用药提醒、服药记录、环境监测及远程设备控制。
