@@ -1,16 +1,8 @@
 # MediLink-IoT
 
-> **Intelligent IoT medication management and family health monitoring system · 面向家庭场景的智能物联网用药管理与健康监测系统**
+家庭用药管理项目：Android 客户端、Java Servlet 后端、MySQL、OneNET 和 STM32/FreeRTOS 固件。支持用药提醒、服药记录、环境监测及远程设备控制。
 
-## Project Overview / 项目简介
-
-**English**
-
-MediLink-IoT is a full-stack smart medication management platform that integrates an Android mobile client, a Java Web backend, a MySQL database, OneNET IoT connectivity, and STM32/FreeRTOS embedded firmware. The system is designed for home medication assistance and supports medication management, reminder interaction, medication-taking records, environmental monitoring, remote device control, and cloud-device communication.
-
-**中文**
-
-MediLink-IoT 是一个面向家庭场景的全栈智能用药管理平台，整合 Android 移动端、Java Web 后端、MySQL 数据库、OneNET 物联网连接以及 STM32/FreeRTOS 嵌入式固件。系统主要用于家庭用药辅助，可实现用药信息管理、提醒交互、服药记录、环境监测、远程设备控制以及云端与硬件设备之间的数据通信。
+Home medication management with an Android client, Java Servlet backend, MySQL, OneNET and STM32/FreeRTOS firmware. The app records medication schedules and intake, displays environmental data and sends device commands.
 
 ## System Architecture / 系统架构
 
