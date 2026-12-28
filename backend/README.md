@@ -1,10 +1,8 @@
 # Backend / 后端
 
-## Overview / 简介
+Java Web backend for MediLink-IoT. It provides authentication, medication management, medication history, feedback, device status queries, and remote device-control APIs.
 
-**English:** This directory contains the Java Web backend of MediLink-IoT. It provides authentication, medication management, medication history, feedback, device status queries, and remote device-control APIs.
-
-**中文：** 本目录为 MediLink-IoT 的 Java Web 后端，负责用户认证、用药管理、服药历史、反馈管理、设备状态查询以及远程设备控制等接口。
+Java Web 后端，负责用户认证、用药管理、服药历史、反馈管理、设备状态查询以及远程设备控制等接口。
 
 ## Technology Stack / 技术栈
 

@@ -1,10 +1,8 @@
 # Mobile / Android 移动端
 
-## Overview / 简介
+Native Android client for MediLink-IoT. Supports user login and registration, device monitoring, remote control, medication management, medication history, and feedback submission.
 
-**English:** This directory contains the native Android client for MediLink-IoT. It provides user login and registration, device monitoring, remote control, medication management, medication history, and feedback submission.
-
-**中文：** 本目录为 MediLink-IoT 的原生 Android 客户端，提供用户登录注册、设备状态监测、远程控制、用药管理、服药记录以及意见反馈等功能。
+原生 Android 客户端，提供用户登录注册、设备状态监测、远程控制、用药管理、服药记录以及意见反馈等功能。
 
 ## Main Technologies / 主要技术
 

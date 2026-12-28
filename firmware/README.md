@@ -1,10 +1,8 @@
 # Firmware / 嵌入式固件
 
-## Overview / 简介
+STM32F1 + FreeRTOS application layer for MediLink-IoT. Handles sensor acquisition, MQTT communication, device-command processing, telemetry upload, and medication-state detection.
 
-**English:** This directory contains the STM32F1 + FreeRTOS application layer for MediLink-IoT. It handles sensor acquisition, MQTT communication, device-command processing, telemetry upload, and medication-state detection.
-
-**中文：** 本目录为 MediLink-IoT 的 STM32F1 + FreeRTOS 嵌入式应用层，负责传感器采集、MQTT 通信、设备控制指令处理、遥测数据上传以及服药状态检测。
+STM32F1 + FreeRTOS 应用层，负责传感器采集、MQTT 通信、设备控制指令处理、遥测数据上传以及服药状态检测。
 
 ## Main Tasks / 主要任务
 
