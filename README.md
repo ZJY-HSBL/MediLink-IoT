@@ -4,9 +4,9 @@
 
 # MediLink-IoT
 
-家庭用药管理项目：Android 客户端、Java Servlet 后端、MySQL、OneNET 和 STM32/FreeRTOS 固件。支持用药提醒、服药记录、环境监测及远程设备控制。
+面向家庭的用药记录和设备管理项目。Android 客户端通过 Java Servlet 后端访问 MySQL 和 OneNET，与 STM32/FreeRTOS 设备交互。
 
-Home medication management with an Android client, Java Servlet backend, MySQL, OneNET and STM32/FreeRTOS firmware. The app records medication schedules and intake, displays environmental data and sends device commands.
+The Android app records medication schedules and intake, displays environmental data and sends device commands. The repository contains the app, Java backend and STM32/FreeRTOS firmware.
 
 ## System Architecture / 系统架构
 
